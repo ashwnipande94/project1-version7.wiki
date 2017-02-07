@@ -15,13 +15,7 @@ Being an E-commerce website it's main purpose is to sell products to its users. 
 * BuyNow
 * WishList
 
-**Tools / Softwares:**
 
-* Eclipse Neon (IDE)
-* Maven
-* Tomcat 9 (Server)
-* GitHub
-* H2 (Database)
 
 **Technologies:**
 
