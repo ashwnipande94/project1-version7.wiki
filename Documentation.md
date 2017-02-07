@@ -1,9 +1,9 @@
-
+  
 
 Welcome to TheBolsoVilla wiki!
 
 
-** Introduction**
+ **INTRODUCTION**
 
 TheBolsoVilla-An E-commerce web portal. This project was developed by Ashwini Pande.
 
@@ -23,5 +23,20 @@ Being an E-commerce website it's main purpose is to sell products to its users. 
 * BuyNow
 * WishList
 
+**Technologies:**
 
+1. **Front**
+
+* BootStrap
+* HTML 5
+* CSS 3
+* AngularJS
+* Javascript / Jquery
+* JSP
+
+2. **Middle**
+
+* Hibernate
+
+3. **Back**
 
