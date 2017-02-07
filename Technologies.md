@@ -15,7 +15,7 @@
 
 3. **Back**
 
-**Spring MVC**
-**Spring Security**
-**Spring Webflow**
+* Spring MVC
+*  Spring Security
+*  Spring Webflow
 
