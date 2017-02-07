@@ -1,47 +1,51 @@
 
 
-OVERVIEW
+**OVERVIEW**
 Let's take a look at the website, it's functionalities, it's purpose etc.
 
-PURPOSE:
-Being an E-commerce website it's main purpose is to sell products to its users. Minikart specifically sells electronic goods to its users.
+**Purpose**:
+Being an E-commerce website it's main purpose is to sell products to its users. TheBolsoVilla specifically sells bags to its users. 'Bolso' is spanish word for bags.
 
-FUNCTIONALITIES:
+**Functionalities:**
 
 
-* * * Register
-Login
-Cart
-BuyNow
-WishList
-Admin Panel
-Search / Filter
+* Register
+* Login
+* Cart
+* BuyNow
+* WishList
 
-Tools / Softwares
+**Tools / Softwares:**
 
-Eclipse Neon (IDE)
-Maven
-Tomcat 9 (Server)
-GitHub
-H2 (Database)
-Technologies
+* Eclipse Neon (IDE)
+* Maven
+* Tomcat 9 (Server)
+* GitHub
+* H2 (Database)
 
-Front
+**Technologies:**
 
-BootStrap
-HTML 5
-CSS 3
-AngularJS
-Javascript / Jquery
-JSP
-Middle
+1. **Front**
 
-Hibernate
-Back
+* BootStrap
+* HTML 5
+* CSS 3
+* AngularJS
+* Javascript / Jquery
+* JSP
 
-Spring MVC
-Spring Security
-Spring Webflow
-ScreenShots & Information
+2. **Middle**
 
-1. Home Page
+* Hibernate
+
+3. **Back**
+
+**Spring MVC**
+**Spring Security**
+**Spring Webflow**
+
+**ScreenShots & Information**
+
+1.** Home Page**
+
+![](http://localhost:8080/TheBolsoVilla/)
