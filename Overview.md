@@ -17,29 +17,3 @@ Being an E-commerce website it's main purpose is to sell products to its users. 
 
 
 
-**Technologies:**
-
-1. **Front**
-
-* BootStrap
-* HTML 5
-* CSS 3
-* AngularJS
-* Javascript / Jquery
-* JSP
-
-2. **Middle**
-
-* Hibernate
-
-3. **Back**
-
-**Spring MVC**
-**Spring Security**
-**Spring Webflow**
-
-**ScreenShots & Information**
-
-1.** Home Page**
-
-![](http://localhost:8080/TheBolsoVilla/)
