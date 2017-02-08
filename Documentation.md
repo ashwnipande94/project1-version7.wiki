@@ -94,7 +94,7 @@ This page shows all the items added in the cart by the user. The user can buy an
 
 **5.Thank You **
 
-![ty](  https://github.com/ashwnipande94/Screenshots/blob/master/Addtocart-2.png)
+![ty](https://github.com/ashwnipande94/Screenshots/blob/master/ty-2.png)
 
 This slider is just to attract users and send a positive vibe about shopping.
 
